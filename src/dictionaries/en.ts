@@ -160,6 +160,19 @@ I work with React, Next.js, and TypeScript, but my focus goes beyond the stack â
         url: "",
       },
       {
+        id: "little-owl",
+        type: "web",
+        context: "Personal project",
+        name: "Little Owl Code",
+        description:
+          "Local, deterministic codebase analyzer for AI-assisted development. Scores architecture, maintainability, complexity, and type safety â€” and shows how a change drifted from the baseline, without uploading your code.",
+        stack: ["TypeScript", "Node.js", "CLI"],
+        youtubeId: "",
+        startSeconds: 0,
+        url: "https://littleowlcode.com/",
+        image: "/projects/little-owl.png",
+      },
+      {
         id: "pickly",
         type: "web",
         context: "Personal project",

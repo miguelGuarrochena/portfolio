@@ -160,6 +160,19 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         url: "",
       },
       {
+        id: "little-owl",
+        type: "web",
+        context: "Proyecto personal",
+        name: "Little Owl Code",
+        description:
+          "Analizador local y determinístico de codebases para desarrollo asistido por IA. Puntúa arquitectura, mantenibilidad, complejidad y type safety — y muestra cómo un cambio se desvió del baseline, sin subir tu código.",
+        stack: ["TypeScript", "Node.js", "CLI"],
+        youtubeId: "",
+        startSeconds: 0,
+        url: "https://littleowlcode.com/",
+        image: "/projects/little-owl.png",
+      },
+      {
         id: "pickly",
         type: "web",
         context: "Proyecto personal",

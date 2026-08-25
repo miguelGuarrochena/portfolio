@@ -160,6 +160,19 @@ I work with React, Next.js, and TypeScript, but my focus goes beyond the stack â
         url: "",
       },
       {
+        id: "getko",
+        type: "web",
+        context: "Personal project",
+        name: "Getko",
+        description:
+          "Digital business card. Design your card with templates, colors, and typography, scan paper cards to digitize them, and share via QR, NFC, WhatsApp, or link. Includes instant card exchange between users and a public directory by category and area.",
+        stack: ["Next.js", "Expo", "TypeScript", "Supabase"],
+        youtubeId: "",
+        startSeconds: 0,
+        url: "https://www.wegetko.com/",
+        image: "/projects/getko.png",
+      },
+      {
         id: "little-owl",
         type: "web",
         context: "Personal project",

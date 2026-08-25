@@ -42,6 +42,7 @@ type ActiveVideo = {
 } | null;
 
 const FALLBACK_GRADIENTS: Record<string, string> = {
+  getko: 'linear-gradient(135deg, #0A1628 0%, #12B981 45%, #1D6FF2 100%)',
   'little-owl': 'linear-gradient(135deg, #1A1208 0%, #E85D04 100%)',
   pickly: 'linear-gradient(135deg, #FF4D6A 0%, #FF8E53 100%)',
   cicalino: 'linear-gradient(135deg, #10142f 0%, #2B3A67 100%)',

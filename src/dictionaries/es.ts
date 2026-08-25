@@ -160,6 +160,19 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         url: "",
       },
       {
+        id: "getko",
+        type: "web",
+        context: "Proyecto personal",
+        name: "Getko",
+        description:
+          "Tarjeta de presentación digital. Diseñás tu tarjeta con plantillas, colores y tipografía propios, escaneás tarjetas de papel para digitalizarlas y compartís por QR, NFC, WhatsApp o enlace. Incluye intercambio instantáneo entre usuarios y directorio público por rubro y zona.",
+        stack: ["Next.js", "Expo", "TypeScript", "Supabase"],
+        youtubeId: "",
+        startSeconds: 0,
+        url: "https://www.wegetko.com/",
+        image: "/projects/getko.png",
+      },
+      {
         id: "little-owl",
         type: "web",
         context: "Proyecto personal",

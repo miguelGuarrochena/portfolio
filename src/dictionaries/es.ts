@@ -170,7 +170,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://www.wegetko.com/",
-        image: "/projects/getko.png",
+        image: "/projects/getko.webp",
       },
       {
         id: "little-owl",
@@ -183,7 +183,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://littleowlcode.com/",
-        image: "/projects/little-owl.png",
+        image: "/projects/little-owl.webp",
       },
       {
         id: "pickly",
@@ -196,7 +196,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://www.letspickly.com/",
-        image: "/projects/pickly.jpg",
+        image: "/projects/pickly.webp",
       },
       {
         id: "cicalino",
@@ -209,7 +209,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://www.cicalino.net/",
-        image: "/projects/cicalino.png",
+        image: "/projects/cicalino.webp",
       },
       {
         id: "iseo",
@@ -222,7 +222,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://www.iseo-rh.com/",
-        image: "/projects/iseo.png",
+        image: "/projects/iseo.webp",
       },
       {
         id: "meme",
@@ -235,7 +235,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://meme-maker-mg.vercel.app/",
-        image: "/projects/meme.jpg",
+        image: "/projects/meme.webp",
       },
       {
         id: "bellolandia",
@@ -248,7 +248,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://bellolandia.com/",
-        image: "/projects/bellolandia.png",
+        image: "/projects/bellolandia.webp",
       },
       {
         id: "kumo",
@@ -261,7 +261,7 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
         youtubeId: "",
         startSeconds: 0,
         url: "https://www.kumo-app.com/",
-        image: "/projects/kumo.png",
+        image: "/projects/kumo.webp",
       },
     ],
   },

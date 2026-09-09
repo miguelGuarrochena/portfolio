@@ -67,17 +67,17 @@ I work with React, Next.js, and TypeScript, but my focus goes beyond the stack â
     present: "Present",
     freelance: {
       company: "Freelance",
-      role: "Mid-level Front End Developer",
+      role: "Product Engineer Â· Frontend-focused",
       period: "November 2025 - Present",
       description:
-        "Deliver high-quality front-end solutions for diverse clients, balancing clean code and user experience. Focus on improving load times, accessibility, and maintainability through smart use of frameworks and performance optimization. Apply a data-driven mindset and problem-solving skills to optimize both user experience and internal operations. Develop and maintain user interfaces for web and mobile platforms using modern frameworks.",
+        "Build and ship digital products end to end, from technical scoping and architecture to implementation, deployment, and ongoing iteration. Focus on frontend engineering while taking ownership of the full product lifecycle, including backend services, databases, integrations, and infrastructure. Work independently on technical decisions, selecting the right architecture and tools for each product. Build modern web and mobile applications using React, Next.js, TypeScript, React Native, and Supabase, with a strong focus on performance, usability, maintainability, and developer experience. Use AI-assisted development tools to accelerate the path from idea to production while maintaining engineering quality and control over technical decisions. Recent products built end to end include Kumo, a personal finance app with AI-powered receipt scanning and shared accounts; Cicalino, a QR-based order notification system for small venues; and Pickly, a group decision-making application.",
     },
     bellolandiaNew: {
       company: "Bellolandia Estudio",
       role: "Tech & Pipeline Collaboration",
-      period: "November 2025 - Present",
+      period: "November 2025 - August 2026",
       description:
-        "Collaborate with animation production teams to improve internal tools and automate workflows. Build and integrate tools to streamline production pipelines, enhancing efficiency and reducing manual tasks. Manage software workflow, version control, and deployment processes to ensure smooth project execution.",
+        "Collaborated with animation production teams to improve internal tools and streamline digital production workflows. Built and integrated tools to automate repetitive processes, reduce manual work, and improve the efficiency of production pipelines. Worked across software workflows, version control, deployment, and technical tooling to support smooth collaboration between creative and technical teams. Contributed to the development and optimization of internal solutions tailored to the studio's production needs.",
     },
     mechanized: {
       company: "Mechanized",

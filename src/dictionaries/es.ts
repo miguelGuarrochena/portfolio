@@ -67,17 +67,17 @@ Trabajo con React, Next.js y TypeScript, pero mi foco va más allá del stack �
     present: "Presente",
     freelance: {
       company: "Freelance",
-      role: "Desarrollador Front End Mid-level",
+      role: "Product Engineer · Enfocado en Frontend",
       period: "Noviembre 2025 - Presente",
       description:
-        "Entrego soluciones front-end de alta calidad para diversos clientes, equilibrando código limpio y experiencia de usuario. Me enfoco en mejorar los tiempos de carga, accesibilidad y mantenibilidad mediante el uso inteligente de frameworks y optimización de rendimiento. Aplico un enfoque basado en datos y habilidades de resolución de problemas para optimizar tanto la experiencia del usuario como las operaciones internas. Desarrollo y mantengo interfaces de usuario para plataformas web y móviles utilizando frameworks modernos.",
+        "Construyo y lanzo productos digitales de principio a fin, desde el análisis técnico y la arquitectura hasta la implementación, el despliegue y la iteración continua. Me enfoco en la ingeniería frontend, haciéndome cargo del ciclo de vida completo del producto, incluyendo servicios backend, bases de datos, integraciones e infraestructura. Trabajo de forma autónoma en las decisiones técnicas, eligiendo la arquitectura y las herramientas adecuadas para cada producto. Desarrollo aplicaciones web y móviles modernas con React, Next.js, TypeScript, React Native y Supabase, con foco en rendimiento, usabilidad, mantenibilidad y experiencia de desarrollo. Uso herramientas de desarrollo asistido por IA para acelerar el camino de la idea a producción, manteniendo la calidad de ingeniería y el control sobre las decisiones técnicas. Entre los productos construidos de principio a fin están Kumo, una app de finanzas personales con escaneo de tickets mediante IA y cuentas compartidas; Cicalino, un sistema de notificación de pedidos por QR para locales pequeños; y Pickly, una aplicación para tomar decisiones en grupo.",
     },
     bellolandiaNew: {
       company: "Bellolandia Estudio",
       role: "Colaboración Técnica y de Pipeline",
-      period: "Noviembre 2025 - Presente",
+      period: "Noviembre 2025 - Agosto 2026",
       description:
-        "Colaboro con equipos de producción de animación para mejorar herramientas internas y automatizar flujos de trabajo. Construyo e integro herramientas para optimizar los pipelines de producción, mejorando la eficiencia y reduciendo tareas manuales. Gestiono flujos de trabajo de software, control de versiones y procesos de implementación para garantizar una ejecución fluida de los proyectos.",
+        "Colaboré con equipos de producción de animación para mejorar herramientas internas y optimizar los flujos de trabajo de producción digital. Construí e integré herramientas para automatizar procesos repetitivos, reducir el trabajo manual y mejorar la eficiencia de los pipelines de producción. Trabajé sobre flujos de trabajo de software, control de versiones, despliegue y herramientas técnicas para facilitar la colaboración entre los equipos creativos y técnicos. Contribuí al desarrollo y la optimización de soluciones internas adaptadas a las necesidades de producción del estudio.",
     },
     mechanized: {
       company: "Mechanized",

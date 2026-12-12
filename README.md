@@ -1,25 +1,14 @@
 # Miguel Guarrochena - Portfolio Website
 
-A modern, responsive portfolio website built with Next.js, Mantine UI, and Framer Motion.
+Interactive bilingual portfolio. The work is the main character.
 
 ## Features
 
-- ✅ **Modern Tech Stack**: Next.js 14 (App Router), Mantine UI, TypeScript, Zustand, Framer Motion
-- ✅ **Responsive Design**: Fully responsive across desktop, tablet, and mobile devices
-- ✅ **Dark/Light Mode**: Complete theme toggle with persistent storage
-- ✅ **Internationalization**: English and Spanish language support
-- ✅ **Smooth Animations**: Subtle Framer Motion animations throughout
-- ✅ **Accessibility**: Semantic HTML, ARIA labels, keyboard navigation
-- ✅ **Production Ready**: Configured for static export and Vercel deployment
-
-## Sections
-
-- **Hero**: Name, role, professional photo, and tagline
-- **About**: Professional summary and background
-- **Skills**: Technical skills (React, Next.js, TypeScript, etc.) and soft skills
-- **Experience**: Timeline of work experience with detailed descriptions
-- **Contact**: Email, phone, LinkedIn with copy-to-clipboard functionality
-- **CV Download**: Direct PDF download of resume
+- **Project selector**: accessible tabs (arrow keys, Home and End) with inline video demos
+- **English and Spanish**: picked from the URL, the last choice or the browser language
+- **Light and dark mode**: follows the system until the visitor chooses
+- **Accessibility**: keyboard navigation, landmarks, AA contrast and reduced motion support
+- **Static export**: ready for Vercel
 
 ## Getting Started
 
@@ -41,16 +30,12 @@ cd portfolio
 npm install
 ```
 
-3. Add your assets to the `/public` folder:
-   - `photo.png` - Your professional photo
-   - `my-cv.pdf` - Your CV/resume in PDF format
-
-4. Start the development server:
+3. Start the development server:
 ```bash
 npm run dev
 ```
 
-5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Deployment
 
@@ -70,57 +55,27 @@ The static files will be generated in the `out` directory.
 
 ## Customization
 
-### Personal Information
-
-All personal information is stored in the translation files:
-- `/src/dictionaries/en.ts` - English content
-- `/src/dictionaries/es.ts` - Spanish content
-
-### Styling
-
-The project uses Mantine's theming system. Customize colors, fonts, and spacing in:
-- `/src/components/ThemeProvider.tsx`
-
-### Adding New Sections
-
-1. Create a new component in `/src/components/`
-2. Add translations to both dictionary files
-3. Import and add to `/src/app/page.tsx`
+- Texts: `src/content/en.ts` and `src/content/es.ts`
+- Projects (links, images, videos, order): `src/content/projects.ts`
+- Email, social links and resumes: `src/content/contact.ts`
+- Colors and fonts: variables at the top of `src/app/globals.css` and `src/app/layout.tsx`
 
 ## Project Structure
 
 ```
 src/
-├── app/
-│   ├── layout.tsx          # Root layout with providers
-│   ├── page.tsx            # Main page component
-│   └── globals.css         # Global styles
-├── components/
-│   ├── ThemeProvider.tsx   # Theme management
-│   ├── Header.tsx          # Navigation header
-│   ├── HeroSection.tsx     # Hero section
-│   ├── AboutSection.tsx    # About section
-│   ├── SkillsSection.tsx   # Skills section
-│   ├── ExperienceSection.tsx # Experience timeline
-│   ├── ContactSection.tsx  # Contact information
-│   └── Footer.tsx          # Footer with social links
-├── dictionaries/
-│   ├── en.ts              # English translations
-│   └── es.ts              # Spanish translations
-├── hooks/
-│   └── useTranslation.ts  # Translation hook
-└── store/
-    └── themeStore.ts      # Zustand theme store
+├── app/          # Layout, page, 404, global styles and social image
+├── components/   # One component per section, plus Icon
+├── content/      # Texts, projects and contact data
+└── lib/ui.ts     # Shared state: language and selected project
 ```
 
 ## Technologies Used
 
-- **Next.js 14**: React framework with App Router
-- **Mantine**: Modern React components library
-- **TypeScript**: Type-safe JavaScript
-- **Zustand**: Lightweight state management
-- **Framer Motion**: Smooth animations
-- **Tabler Icons**: Beautiful icon set
+- **Next.js 14** with App Router and static export
+- **TypeScript**
+- **Zustand** for shared UI state
+- **Plain CSS**, no component library
 
 ## License
 

@@ -1,23 +1,19 @@
+'use client';
+
 import Link from 'next/link';
-import { Container, Title, Text, Button, Stack } from '@mantine/core';
+import { useLocaleSync, useT } from '@/lib/ui';
 
 export default function NotFound() {
+  useLocaleSync();
+  const t = useT();
   return (
-    <Container size="sm" py={80}>
-      <Stack align="center" gap="lg">
-        <Title order={1} size="h1">
-          404
-        </Title>
-        <Title order={2} size="h2">
-          Page Not Found
-        </Title>
-        <Text c="dimmed" ta="center">
-          Sorry, the page you're looking for doesn't exist. It might have been moved or deleted.
-        </Text>
-        <Button component={Link} href="/" size="lg">
-          Go back home
-        </Button>
-      </Stack>
-    </Container>
+    <main className="not-found">
+      <div className="wrap">
+        <p className="not-found-code">404</p>
+        <h1>{t.notFound.title}</h1>
+        <p>{t.notFound.body}</p>
+        <Link className="button" href="/">{t.notFound.home}</Link>
+      </div>
+    </main>
   );
 }

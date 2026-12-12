@@ -345,15 +345,14 @@ main > section#contact { position: relative; isolation: isolate; overflow: hidde
 
   .projects-grid, .about-grid { grid-template-columns: minmax(0, 1fr); }
   .projects-grid { gap: 1.5rem; }
-  .project-tabs {
-    position: relative;
-    flex-direction: row;
-    margin: 0 calc(-1 * clamp(1.25rem, 4vw, 3.5rem)) 0;
-    padding: 0.375rem clamp(1.25rem, 4vw, 3.5rem);
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .project-tabs button { flex: none; }
+  .project-tabs { flex-flow: row wrap; gap: 0.375rem; margin: 0; }
+  .project-tabs button { min-height: 2.5rem; padding-inline: 0.75rem; font-size: 1rem; }
+  .project-tabs button[aria-selected='false'] { background: color-mix(in srgb, var(--text) 7%, transparent); }
+
+  /* La captura se ve entera, sin recortes; los videos son 16:9 */
+  .screen-media { aspect-ratio: auto; }
+  .screen-media iframe { height: auto; aspect-ratio: 16 / 9; }
+  .cover, .screen-media img { height: auto; }
 
   /* En celular las ondas suben desde el pie */
   main > section#contact { padding-bottom: 48vw; }
@@ -371,7 +370,9 @@ main > section#contact { position: relative; isolation: isolate; overflow: hidde
   .langs button, .icon-button { min-width: 2.25rem; }
   .menu-button { padding-inline: 0.7rem; }
   .screen-body { grid-template-columns: minmax(0, 1fr); margin-top: 1.25rem; }
-  .screen-media { aspect-ratio: 3 / 2; border-radius: 0.625rem; }
+  .screen-media { border-radius: 0.625rem; }
+  .cover-badge { right: 0.625rem; bottom: 0.625rem; width: 2.5rem; height: 2.5rem; }
+  .cover-play { inset: 0; width: 3.5rem; height: 3.5rem; }
   .about dl > div { grid-template-columns: 5.5rem 1fr; }
 }
 

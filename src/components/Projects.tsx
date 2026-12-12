@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { projects, type Project } from '@/content/projects';
-import { prefersReducedMotion, useT, useUi } from '@/lib/ui';
+import { useT, useUi } from '@/lib/ui';
 import { Icon } from './Icon';
 
 const cover = (project: Project) =>
@@ -86,19 +86,7 @@ function ProjectScreen({ project }: { project: Project }) {
 export function Projects() {
   const t = useT();
   const { projectId, selectProject } = useUi();
-  const list = useRef<HTMLDivElement>(null);
   const selected = projects.find((project) => project.id === projectId)!;
-
-  // En celular la lista es una tira: mantiene a la vista el proyecto elegido.
-  useEffect(() => {
-    const strip = list.current;
-    const tab = document.getElementById(`tab-${projectId}`);
-    if (!strip || !tab) return;
-    strip.scrollTo({
-      left: tab.offsetLeft - (strip.clientWidth - tab.offsetWidth) / 2,
-      behavior: prefersReducedMotion() ? 'auto' : 'smooth',
-    });
-  }, [projectId]);
 
   const onKeyDown = (event: React.KeyboardEvent) => {
     const index = projects.indexOf(selected);
@@ -126,7 +114,7 @@ export function Projects() {
       <div className="wrap projects-grid">
         <div className="projects-side">
           <h2 id="projects-title">{t.projects.title}</h2>
-          <div className="project-tabs" ref={list} role="tablist" aria-labelledby="projects-title" onKeyDown={onKeyDown}>
+          <div className="project-tabs" role="tablist" aria-labelledby="projects-title" onKeyDown={onKeyDown}>
             {projects.map((project) => (
               <button
                 key={project.id}

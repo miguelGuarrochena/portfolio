@@ -10,7 +10,7 @@ const LOCALES: { id: Locale; name: string }[] = [
   { id: 'es', name: 'Español' },
 ];
 
-function ThemeToggle() {
+export function ThemeToggle() {
   const t = useT();
   const [dark, setDark] = useState(false);
 

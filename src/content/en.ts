@@ -44,7 +44,7 @@ export const en: Dictionary = {
     stack: 'Built with',
     items: {
       cicalino: { context: 'Personal project', description: "Order notifier for food businesses. Customers scan a QR code and get an alert on their phone when the order is ready, with no buzzers and nothing to install." },
-      kumo: { context: 'Personal project', description: 'Personal finance with expenses, budgets, reminders and shopping lists. It sends WhatsApp notifications and reads receipts with AI.' },
+      kumo: { context: 'Personal project', description: 'Personal finance with expenses, budgets, reminders and shopping lists. It sends push notifications and reads receipts with AI.' },
       getko: { context: 'Personal project', description: 'Digital business card. Design yours, scan paper ones and share by QR, NFC, WhatsApp or link. It includes a public directory by category and area.' },
       mlops: { context: 'Mechanized', description: 'Platform to train, deploy and monitor AI models. It covers the full model lifecycle, from dataset to production, with automated workflows and traceability.' },
       modernize: { context: 'Mechanized', description: 'Analyzes, refactors and translates COBOL mainframe applications into modern stacks while keeping the business logic. The demo uses CardDemo, the IBM sample.' },

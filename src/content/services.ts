@@ -27,7 +27,7 @@ export const services = {
       text: 'Menos tareas repetidas: avisos por WhatsApp, lectura de tickets y datos que pasan solos de un lado a otro.',
       includes: ['Bots y avisos de WhatsApp', 'Lectura de documentos con IA', 'Conexión entre tus herramientas'],
       project: 'kumo',
-      proof: 'Aplicación propia de finanzas que avisa por WhatsApp y lee tickets con IA.',
+      proof: 'Aplicación propia de finanzas que lee los tickets de compra con IA para cargar los gastos.',
     },
   ] satisfies { title: string; text: string; includes: string[]; project: ProjectId; proof: string }[],
   steps: [

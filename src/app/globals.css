@@ -6,7 +6,7 @@
   --line: #d9dfe0;
   --soft: #f0f3f3;
   --tint: #c9e3dc;
-  /* Bloque de cierre (contacto y pie): en modo oscuro se invierte */
+  /* Bloque de cierre (contacto y pie): oscuro en los dos modos */
   --stage: var(--tint);
   --brand: #15191a;
   --on-brand: var(--tint);
@@ -23,8 +23,6 @@
   --line: #313839;
   --soft: #1b2021;
   --stage: color-mix(in oklab, var(--tint) 26%, #0c0f10);
-  --brand: var(--tint);
-  --on-brand: #15191a;
 }
 
 *,

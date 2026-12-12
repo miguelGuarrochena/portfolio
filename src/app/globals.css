@@ -298,17 +298,7 @@ details[open] .job-toggle { transform: rotate(45deg); }
 .about dd { color: var(--muted); }
 
 /* Contacto: cierre de marca */
-main > section#contact { position: relative; isolation: isolate; overflow: hidden; padding-block: clamp(4.5rem, 8vw, 7.5rem); }
-.waves { position: absolute; z-index: -1; top: 50%; left: 100%; width: 74vw; translate: -50% -50%; }
-.waves circle {
-  fill: none;
-  stroke: color-mix(in srgb, var(--on-brand) calc(17% - var(--i) * 2%), var(--brand));
-  stroke-width: 14;
-  transform-origin: center;
-}
-.waves .waves-core { fill: color-mix(in srgb, var(--on-brand) 17%, var(--brand)); stroke: none; }
-.contact:has(a:hover, button:hover) .waves circle { animation: wave 0.7s calc(var(--i, 0) * 70ms) var(--ease); }
-@keyframes wave { 40% { transform: scale(1.03); } }
+main > section#contact { padding-block: clamp(4.5rem, 8vw, 7.5rem); }
 
 .contact { --text: var(--on-brand); --page: var(--brand); background: var(--brand); color: var(--on-brand); }
 .contact h2 { font-size: clamp(3.5rem, 9.4vw, 8.5rem); line-height: 0.94; letter-spacing: -0.035em; }
@@ -351,10 +341,6 @@ main > section#contact { position: relative; isolation: isolate; overflow: hidde
   .screen-media { aspect-ratio: auto; }
   .screen-media iframe { height: auto; aspect-ratio: 16 / 9; }
   .cover, .screen-media img { height: auto; }
-
-  /* En celular las ondas suben desde el pie */
-  main > section#contact { padding-bottom: 48vw; }
-  .waves { top: 100%; left: 50%; width: 84vw; }
 
   .jobs summary { grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 1rem; }
   .job-period, .job-title { grid-column: 1; }

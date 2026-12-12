@@ -5,18 +5,6 @@ import { contact } from '@/content/contact';
 import { useT, useUi } from '@/lib/ui';
 import { Logo } from './Icon';
 
-/** Ondas que salen del borde, como una voz. Decorativas: se mueven al acercarse a un acceso. */
-function Waves() {
-  return (
-    <svg className="waves" viewBox="0 0 800 800" aria-hidden="true">
-      <circle cx="400" cy="400" r="34" className="waves-core" />
-      {Array.from({ length: 7 }, (_, i) => (
-        <circle key={i} cx="400" cy="400" r={82 + i * 50} style={{ '--i': i } as React.CSSProperties} />
-      ))}
-    </svg>
-  );
-}
-
 export function Contact() {
   const t = useT();
   const locale = useUi((state) => state.locale);
@@ -33,7 +21,6 @@ export function Contact() {
 
   return (
     <section id="contact" className="contact" aria-labelledby="contact-title">
-      <Waves />
       <div className="wrap">
         <div>
           <h2 id="contact-title">{t.contact.title}</h2>

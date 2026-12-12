@@ -66,7 +66,7 @@ export const en: Dictionary = {
       { company: 'Selehann', role: 'Junior Front End Developer', period: 'Apr 2022 – Dec 2022', points: ['Built and maintained responsive, accessible interfaces with React and TypeScript.', 'Supported legacy code migration, testing and internal tool development.'] },
       { company: 'Bellolandia', role: 'Project Manager', period: 'Jan 2021 – Apr 2022', points: ['Led audiovisual projects, coordinating teams and delivery dates.'] },
       { company: 'Bosonit', role: 'Junior Front End Developer', period: 'Jan 2020 – Oct 2020', points: ['Helped implement web and mobile designs and develop interfaces.'] },
-      { company: 'Bosonit', role: 'Data Management', period: 'Aug 2019 – Jan 2020', points: ['Worked on IT processes and data management to support decision making.'] },
+      { company: 'Bosonit', role: 'Data Management', period: 'Sep 2019 – Jan 2020', points: ['Worked on IT processes and data management to support decision making.'] },
     ],
   },
   about: {

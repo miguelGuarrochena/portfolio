@@ -1,7 +1,6 @@
 'use client';
 
 import { useT } from '@/lib/ui';
-import { Portrait } from './Portrait';
 
 export function Intro() {
   const t = useT();
@@ -9,7 +8,7 @@ export function Intro() {
     <section id="top" className="intro" aria-labelledby="intro-title">
       <div className="wrap">
         <div className="intro-person">
-          <Portrait />
+          <img src="/images/miguel.webp" alt="" width={320} height={320} />
           <p><strong>{t.intro.greeting}</strong> {t.intro.role}</p>
         </div>
         <h1 id="intro-title">{t.intro.title}</h1>

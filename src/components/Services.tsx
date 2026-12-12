@@ -7,7 +7,6 @@ import { useUi } from '@/lib/ui';
 import { ChatDemo } from './ChatDemo';
 import { ThemeToggle } from './Header';
 import { Icon } from './Icon';
-import { Portrait } from './Portrait';
 
 /** Servicios: página en español para compartir con clientes de Workana. */
 export function Services() {
@@ -37,7 +36,7 @@ export function Services() {
         <section id="top" className="intro" aria-labelledby="intro-title">
           <div className="wrap">
             <div className="intro-person">
-              <Portrait />
+              <img src="/images/miguel.webp" alt="" width={320} height={320} />
               <p><strong>Hola, soy Miguel.</strong> {intro.role}</p>
             </div>
             <h1 id="intro-title">{intro.title}</h1>

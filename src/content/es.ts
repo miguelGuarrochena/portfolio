@@ -49,8 +49,8 @@ export const es: Dictionary = {
       { company: 'Mechanized', role: 'Desarrollador Front End Mid-level', period: 'Dic 2022 – nov 2025', points: ['Desarrollé interfaces web y móviles con React, Next.js y TypeScript.', 'Mejoré el rendimiento con code splitting y caching, y cuidé la compatibilidad entre navegadores.', 'Sumé componentes reutilizables y mejores prácticas de control de versiones.'] },
       { company: 'Selehann', role: 'Desarrollador Front End Junior', period: 'Abr 2022 – dic 2022', points: ['Construí y mantuve interfaces responsivas y accesibles con React y TypeScript.', 'Apoyé la migración de código legacy, el testing y el desarrollo de herramientas internas.'] },
       { company: 'Bellolandia', role: 'Gerente de Proyecto', period: 'Ene 2021 – abr 2022', points: ['Lideré proyectos audiovisuales, coordinando equipos y plazos de entrega.'] },
-      { company: 'Bosonit (España)', role: 'Desarrollador Front End Junior', period: 'Ene 2020 – oct 2020', points: ['Participé en la implementación de diseño web y móvil y en el desarrollo de interfaces.'] },
-      { company: 'Bosonit (España)', role: 'Gestión de Datos', period: 'Ago 2019 – ene 2020', points: ['Trabajé en procesos de TI y gestión de datos para apoyar la toma de decisiones.'] },
+      { company: 'Bosonit', role: 'Desarrollador Front End Junior', period: 'Ene 2020 – oct 2020', points: ['Participé en la implementación de diseño web y móvil y en el desarrollo de interfaces.'] },
+      { company: 'Bosonit', role: 'Gestión de Datos', period: 'Ago 2019 – ene 2020', points: ['Trabajé en procesos de TI y gestión de datos para apoyar la toma de decisiones.'] },
     ],
   },
   about: {

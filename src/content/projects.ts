@@ -20,7 +20,7 @@ export const projects: Project[] = [
   { id: 'vmshift', kind: 'video', name: 'VMShift', stack: ['Next.js', 'React', 'TypeScript'], youtubeId: 'vOvt-jMorQw', startSeconds: 200 },
   { id: 'getko', kind: 'web', name: 'Getko', stack: ['Next.js', 'Expo', 'TypeScript', 'Supabase'], url: 'https://www.wegetko.com/', image: '/projects/getko.webp' },
   { id: 'cicalino', kind: 'web', name: 'Cicalino', stack: ['Next.js', 'React', 'TypeScript'], url: 'https://www.cicalino.net/', image: '/projects/cicalino.webp' },
-  { id: 'kumo', kind: 'web', name: 'Kumo', stack: ['Next.js', 'TypeScript', 'Supabase'], url: 'https://www.kumo-app.com/', image: '/projects/kumo.webp' },
+  { id: 'kumo', kind: 'web', name: 'Kumo', stack: ['Next.js', 'TypeScript', 'Supabase'], url: 'https://www.kumo-app.com/demo', image: '/projects/kumo.webp' },
   { id: 'pickly', kind: 'web', name: 'Pickly', stack: ['Next.js', 'React', 'TypeScript', 'PWA'], url: 'https://www.letspickly.com/', image: '/projects/pickly.webp' },
   { id: 'littleOwl', kind: 'web', name: 'Little Owl Code', stack: ['TypeScript', 'Node.js', 'CLI'], url: 'https://littleowlcode.com/', image: '/projects/little-owl.webp' },
   { id: 'meme', kind: 'web', name: 'Meme Maker', stack: ['React', 'Next.js', 'TypeScript'], url: 'https://meme-maker-mg.vercel.app/', image: '/projects/meme.webp' },
